@@ -1,0 +1,1001 @@
+gender,race/ethnicity,parental level of education,lunch,test preparation course,math score,reading score,writing score
+female,group B,bachelor's degree,standard,none,0.72,0.6626506024096386,0.7111111111111111
+female,group C,some college,standard,completed,0.69,0.8795180722891566,0.8666666666666667
+female,group B,master's degree,standard,none,0.9,0.9397590361445783,0.9222222222222223
+male,group A,associate's degree,free/reduced,none,0.47,0.4819277108433735,0.37777777777777777
+male,group C,some college,standard,none,0.76,0.7349397590361446,0.7222222222222222
+female,group B,associate's degree,standard,none,0.71,0.7951807228915663,0.7555555555555555
+female,group B,some college,standard,completed,0.88,0.9397590361445783,0.9111111111111111
+male,group B,some college,free/reduced,none,0.4,0.3132530120481928,0.32222222222222224
+male,group D,high school,free/reduced,completed,0.64,0.5662650602409639,0.6333333333333333
+female,group B,high school,free/reduced,none,0.38,0.5180722891566265,0.4444444444444444
+male,group C,associate's degree,standard,none,0.58,0.4457831325301205,0.4666666666666667
+male,group D,associate's degree,standard,none,0.4,0.42168674698795183,0.36666666666666664
+female,group B,high school,standard,none,0.65,0.7710843373493976,0.7
+male,group A,some college,standard,completed,0.78,0.6626506024096386,0.6666666666666666
+female,group A,master's degree,standard,none,0.5,0.43373493975903615,0.5333333333333333
+female,group C,some high school,standard,none,0.69,0.6987951807228916,0.7555555555555555
+male,group C,high school,standard,none,0.88,0.8674698795180723,0.8444444444444444
+female,group B,some high school,free/reduced,none,0.18,0.18072289156626506,0.2
+male,group C,master's degree,free/reduced,completed,0.46,0.30120481927710846,0.4
+female,group C,associate's degree,free/reduced,none,0.54,0.4939759036144578,0.5666666666666667
+male,group D,high school,standard,none,0.66,0.6265060240963856,0.5888888888888889
+female,group B,some college,free/reduced,completed,0.65,0.6987951807228916,0.6666666666666666
+male,group D,some college,standard,none,0.44,0.4457831325301205,0.4777777777777778
+female,group C,some high school,standard,none,0.69,0.6746987951807228,0.7
+male,group D,bachelor's degree,free/reduced,completed,0.74,0.6506024096385542,0.7777777777777778
+male,group A,master's degree,free/reduced,none,0.73,0.6867469879518072,0.6888888888888889
+male,group B,some college,standard,none,0.69,0.4457831325301205,0.5
+female,group C,bachelor's degree,standard,none,0.67,0.6265060240963856,0.7222222222222222
+male,group C,high school,standard,none,0.7,0.6385542168674698,0.6111111111111112
+female,group D,master's degree,standard,none,0.62,0.6385542168674698,0.7222222222222222
+female,group D,some college,standard,none,0.69,0.6867469879518072,0.7111111111111111
+female,group B,some college,standard,none,0.63,0.5783132530120482,0.5666666666666667
+female,group E,master's degree,free/reduced,none,0.56,0.6626506024096386,0.6111111111111112
+male,group D,some college,standard,none,0.4,0.30120481927710846,0.3111111111111111
+male,group E,some college,standard,none,0.97,0.8433734939759037,0.8
+male,group E,associate's degree,standard,completed,0.81,0.7710843373493976,0.7666666666666667
+female,group D,associate's degree,standard,none,0.74,0.7710843373493976,0.8111111111111111
+female,group D,some high school,free/reduced,none,0.5,0.5662650602409639,0.5444444444444444
+female,group D,associate's degree,free/reduced,completed,0.75,0.8795180722891566,0.8666666666666667
+male,group B,associate's degree,free/reduced,none,0.57,0.46987951807228917,0.5222222222222223
+male,group C,associate's degree,free/reduced,none,0.55,0.5301204819277109,0.4888888888888889
+female,group C,associate's degree,standard,none,0.58,0.6746987951807228,0.6444444444444445
+female,group B,associate's degree,standard,none,0.53,0.4939759036144578,0.6111111111111112
+male,group B,some college,free/reduced,completed,0.59,0.5783132530120482,0.6222222222222222
+female,group E,associate's degree,free/reduced,none,0.5,0.46987951807228917,0.4888888888888889
+male,group B,associate's degree,standard,none,0.65,0.4457831325301205,0.5222222222222223
+female,group A,associate's degree,standard,completed,0.55,0.5783132530120482,0.5777777777777777
+female,group C,high school,standard,none,0.66,0.6506024096385542,0.7333333333333333
+female,group D,associate's degree,free/reduced,completed,0.57,0.6867469879518072,0.7333333333333333
+male,group C,high school,standard,completed,0.82,0.8072289156626506,0.8
+male,group E,some college,standard,none,0.53,0.4578313253012048,0.4222222222222222
+male,group E,associate's degree,free/reduced,completed,0.77,0.6265060240963856,0.6444444444444445
+male,group C,some college,standard,none,0.53,0.3253012048192771,0.35555555555555557
+male,group D,high school,standard,none,0.88,0.7349397590361446,0.7222222222222222
+female,group C,some high school,free/reduced,completed,0.71,0.8072289156626506,0.8555555555555555
+female,group C,high school,free/reduced,none,0.33,0.2891566265060241,0.36666666666666664
+female,group E,associate's degree,standard,completed,0.82,0.8192771084337349,0.8444444444444444
+male,group D,associate's degree,standard,none,0.52,0.4578313253012048,0.43333333333333335
+male,group D,some college,standard,completed,0.58,0.5060240963855421,0.5333333333333333
+female,group C,some high school,free/reduced,none,0.0,0.0,0.0
+male,group E,bachelor's degree,free/reduced,completed,0.79,0.6867469879518072,0.6888888888888889
+male,group A,some high school,free/reduced,none,0.39,0.26506024096385544,0.26666666666666666
+male,group A,associate's degree,free/reduced,none,0.62,0.5301204819277109,0.5
+female,group C,associate's degree,standard,none,0.69,0.7590361445783133,0.6777777777777778
+female,group D,some high school,standard,none,0.59,0.4939759036144578,0.5444444444444444
+male,group B,some high school,standard,none,0.67,0.5662650602409639,0.5666666666666667
+male,group D,some high school,free/reduced,none,0.45,0.24096385542168675,0.3
+female,group C,some college,standard,none,0.6,0.6626506024096386,0.7111111111111111
+male,group B,associate's degree,free/reduced,none,0.61,0.4939759036144578,0.5111111111111111
+female,group C,associate's degree,standard,none,0.39,0.5662650602409639,0.5222222222222223
+female,group D,some college,free/reduced,completed,0.58,0.5542168674698795,0.7
+male,group D,some college,standard,completed,0.63,0.4578313253012048,0.5888888888888889
+female,group A,associate's degree,free/reduced,none,0.41,0.40963855421686746,0.4222222222222222
+male,group C,some high school,free/reduced,none,0.61,0.4819277108433735,0.5111111111111111
+male,group C,some high school,standard,none,0.49,0.3855421686746988,0.34444444444444444
+male,group B,associate's degree,free/reduced,none,0.44,0.2891566265060241,0.3111111111111111
+male,group E,some high school,standard,none,0.3,0.10843373493975904,0.13333333333333333
+male,group A,bachelor's degree,standard,completed,0.8,0.7349397590361446,0.7888888888888889
+female,group D,some high school,standard,completed,0.61,0.6867469879518072,0.6888888888888889
+female,group E,master's degree,standard,none,0.62,0.6144578313253012,0.6444444444444445
+female,group B,associate's degree,standard,none,0.47,0.3855421686746988,0.4444444444444444
+male,group B,high school,free/reduced,none,0.49,0.3373493975903614,0.3888888888888889
+male,group A,some college,free/reduced,completed,0.5,0.3614457831325301,0.4888888888888889
+male,group E,associate's degree,standard,none,0.72,0.5662650602409639,0.5888888888888889
+male,group D,high school,free/reduced,none,0.42,0.26506024096385544,0.26666666666666666
+female,group C,some college,standard,none,0.73,0.7590361445783133,0.8
+female,group C,some college,free/reduced,none,0.76,0.7951807228915663,0.8666666666666667
+female,group D,associate's degree,standard,none,0.71,0.6506024096385542,0.7111111111111111
+female,group A,some college,standard,none,0.58,0.6385542168674698,0.6333333333333333
+female,group D,some high school,standard,none,0.73,0.8313253012048193,0.8
+female,group C,bachelor's degree,standard,none,0.65,0.6626506024096386,0.7111111111111111
+male,group C,high school,free/reduced,none,0.27,0.20481927710843373,0.28888888888888886
+male,group C,high school,standard,none,0.71,0.7469879518072289,0.6777777777777778
+male,group C,associate's degree,free/reduced,completed,0.43,0.3373493975903614,0.4444444444444444
+female,group B,some college,standard,none,0.79,0.8313253012048193,0.9111111111111111
+male,group C,associate's degree,free/reduced,completed,0.78,0.7710843373493976,0.8
+male,group B,some high school,standard,completed,0.65,0.5903614457831325,0.5777777777777777
+female,group E,some college,standard,completed,0.63,0.6626506024096386,0.6666666666666666
+female,group D,some college,free/reduced,none,0.58,0.6024096385542169,0.5777777777777777
+female,group D,bachelor's degree,standard,none,0.65,0.6024096385542169,0.5777777777777777
+male,group B,some college,standard,none,0.79,0.6024096385542169,0.6333333333333333
+male,group D,bachelor's degree,standard,completed,0.68,0.6867469879518072,0.7111111111111111
+female,group D,associate's degree,standard,none,0.85,0.891566265060241,0.8777777777777778
+male,group B,high school,standard,completed,0.6,0.3253012048192771,0.4111111111111111
+male,group C,some college,standard,completed,0.98,0.8313253012048193,0.8888888888888888
+female,group C,some college,standard,none,0.58,0.6024096385542169,0.6888888888888889
+female,group D,master's degree,standard,none,0.87,1.0,1.0
+male,group E,associate's degree,standard,completed,0.66,0.5542168674698795,0.6
+female,group B,associate's degree,free/reduced,none,0.52,0.7108433734939759,0.6666666666666666
+female,group B,some high school,standard,none,0.7,0.5662650602409639,0.6888888888888889
+female,group D,associate's degree,free/reduced,completed,0.77,0.8674698795180723,0.9777777777777777
+male,group C,high school,standard,none,0.62,0.4578313253012048,0.43333333333333335
+male,group A,associate's degree,standard,none,0.54,0.43373493975903615,0.4111111111111111
+female,group D,some college,standard,none,0.51,0.4939759036144578,0.4888888888888889
+female,group E,bachelor's degree,standard,completed,0.99,1.0,1.0
+male,group C,high school,standard,none,0.84,0.7228915662650602,0.7111111111111111
+female,group B,bachelor's degree,free/reduced,none,0.75,0.8192771084337349,0.8
+female,group D,bachelor's degree,standard,none,0.78,0.7831325301204819,0.7666666666666667
+female,group D,some high school,standard,none,0.51,0.5542168674698795,0.5666666666666667
+female,group C,some college,standard,none,0.55,0.6265060240963856,0.6111111111111112
+female,group C,bachelor's degree,standard,completed,0.79,0.9036144578313253,0.8777777777777778
+male,group B,associate's degree,standard,completed,0.91,0.8674698795180723,0.9111111111111111
+female,group C,some college,standard,completed,0.88,0.9156626506024096,0.9222222222222223
+male,group D,high school,free/reduced,none,0.63,0.4819277108433735,0.5111111111111111
+male,group E,some college,standard,none,0.83,0.7590361445783133,0.7
+female,group B,high school,standard,none,0.87,0.9397590361445783,0.8444444444444444
+male,group B,some high school,standard,none,0.72,0.6144578313253012,0.6333333333333333
+male,group D,some college,standard,completed,0.65,0.7228915662650602,0.7111111111111111
+male,group D,master's degree,standard,none,0.82,0.7831325301204819,0.7111111111111111
+female,group A,bachelor's degree,standard,none,0.51,0.3855421686746988,0.45555555555555555
+male,group D,master's degree,standard,none,0.89,0.8072289156626506,0.8
+male,group C,some high school,free/reduced,completed,0.53,0.24096385542168675,0.3333333333333333
+male,group E,some college,free/reduced,completed,0.87,0.6867469879518072,0.6666666666666666
+female,group C,some college,standard,completed,0.75,0.7710843373493976,0.8222222222222222
+male,group D,bachelor's degree,free/reduced,completed,0.74,0.7469879518072289,0.7222222222222222
+male,group C,bachelor's degree,standard,none,0.58,0.4578313253012048,0.4222222222222222
+male,group B,some high school,standard,completed,0.51,0.4457831325301205,0.34444444444444444
+male,group E,high school,standard,none,0.7,0.4578313253012048,0.5111111111111111
+female,group C,associate's degree,standard,none,0.59,0.5903614457831325,0.6333333333333333
+male,group D,some college,standard,completed,0.71,0.5301204819277109,0.6555555555555556
+female,group D,some high school,standard,none,0.76,0.6626506024096386,0.6777777777777778
+female,group C,some college,free/reduced,none,0.59,0.5421686746987951,0.6
+female,group E,some college,free/reduced,completed,0.42,0.4578313253012048,0.4888888888888889
+male,group A,high school,standard,none,0.57,0.3132530120481928,0.4111111111111111
+male,group D,some college,standard,none,0.88,0.6746987951807228,0.7555555555555555
+female,group C,some college,free/reduced,none,0.22,0.26506024096385544,0.25555555555555554
+male,group B,some high school,standard,none,0.88,0.8072289156626506,0.7222222222222222
+male,group C,associate's degree,free/reduced,none,0.73,0.6144578313253012,0.6222222222222222
+female,group D,bachelor's degree,standard,completed,0.68,0.6987951807228916,0.7888888888888889
+male,group E,associate's degree,free/reduced,completed,1.0,1.0,0.9222222222222223
+male,group A,some high school,standard,completed,0.62,0.6024096385542169,0.6555555555555556
+male,group A,bachelor's degree,standard,none,0.77,0.6024096385542169,0.6444444444444445
+female,group B,associate's degree,standard,completed,0.59,0.6385542168674698,0.6222222222222222
+male,group D,bachelor's degree,standard,none,0.54,0.3855421686746988,0.4111111111111111
+male,group D,some high school,standard,none,0.62,0.6024096385542169,0.5666666666666667
+female,group C,some college,standard,completed,0.7,0.8674698795180723,0.8666666666666667
+female,group E,high school,free/reduced,completed,0.66,0.6867469879518072,0.7555555555555555
+male,group B,some college,free/reduced,none,0.6,0.5180722891566265,0.5555555555555556
+female,group B,associate's degree,standard,completed,0.61,0.8313253012048193,0.8555555555555555
+male,group D,associate's degree,free/reduced,none,0.66,0.5421686746987951,0.6
+male,group B,associate's degree,free/reduced,completed,0.82,0.7349397590361446,0.7111111111111111
+female,group E,some college,free/reduced,completed,0.75,0.8554216867469879,0.8333333333333334
+male,group B,master's degree,free/reduced,none,0.49,0.43373493975903615,0.4666666666666667
+male,group C,high school,standard,none,0.52,0.43373493975903615,0.43333333333333335
+female,group E,master's degree,standard,none,0.81,0.9036144578313253,0.9
+female,group C,bachelor's degree,standard,completed,0.96,1.0,1.0
+male,group C,high school,free/reduced,completed,0.53,0.40963855421686746,0.45555555555555555
+female,group B,master's degree,free/reduced,completed,0.58,0.7108433734939759,0.7555555555555555
+female,group B,high school,standard,completed,0.68,0.7951807228915663,0.7555555555555555
+female,group C,some college,free/reduced,completed,0.67,0.6987951807228916,0.6666666666666666
+male,group A,high school,standard,completed,0.72,0.6746987951807228,0.7111111111111111
+male,group E,some high school,standard,none,0.94,0.8554216867469879,0.7555555555555555
+female,group D,some college,standard,none,0.79,0.8313253012048193,0.7888888888888889
+female,group C,associate's degree,standard,none,0.63,0.6024096385542169,0.6666666666666666
+female,group C,bachelor's degree,free/reduced,completed,0.43,0.40963855421686746,0.4888888888888889
+female,group C,master's degree,standard,completed,0.81,0.891566265060241,0.8555555555555555
+female,group B,high school,free/reduced,completed,0.46,0.4457831325301205,0.5333333333333333
+female,group C,associate's degree,standard,completed,0.71,0.7228915662650602,0.7444444444444445
+female,group B,master's degree,free/reduced,completed,0.52,0.6385542168674698,0.5777777777777777
+female,group D,some high school,standard,completed,0.97,1.0,1.0
+male,group C,master's degree,free/reduced,completed,0.62,0.6144578313253012,0.7222222222222222
+female,group C,some college,free/reduced,none,0.46,0.5662650602409639,0.6222222222222222
+female,group E,high school,standard,none,0.5,0.39759036144578314,0.4111111111111111
+female,group D,associate's degree,standard,none,0.65,0.6265060240963856,0.6666666666666666
+male,group C,some high school,free/reduced,completed,0.45,0.42168674698795183,0.43333333333333335
+male,group C,associate's degree,free/reduced,completed,0.65,0.6024096385542169,0.6111111111111112
+male,group E,high school,standard,none,0.8,0.7108433734939759,0.6111111111111112
+male,group D,some high school,standard,completed,0.62,0.5903614457831325,0.6444444444444445
+male,group B,some high school,free/reduced,none,0.48,0.42168674698795183,0.3888888888888889
+female,group C,bachelor's degree,standard,none,0.77,0.8554216867469879,0.8555555555555555
+female,group E,associate's degree,standard,none,0.66,0.5783132530120482,0.6555555555555556
+male,group D,some college,standard,completed,0.76,0.7951807228915663,0.7666666666666667
+female,group B,some high school,standard,none,0.62,0.5662650602409639,0.6222222222222222
+male,group D,some college,standard,completed,0.77,0.5421686746987951,0.5777777777777777
+female,group C,master's degree,standard,completed,0.69,0.8072289156626506,0.8333333333333334
+male,group D,associate's degree,standard,none,0.61,0.4578313253012048,0.4666666666666667
+male,group C,some high school,free/reduced,completed,0.59,0.6265060240963856,0.6111111111111112
+male,group E,high school,free/reduced,none,0.55,0.46987951807228917,0.45555555555555555
+female,group B,some college,free/reduced,none,0.45,0.43373493975903615,0.5
+female,group B,bachelor's degree,free/reduced,none,0.78,0.7469879518072289,0.7333333333333333
+female,group C,associate's degree,standard,completed,0.67,0.8072289156626506,0.8444444444444444
+female,group D,some college,free/reduced,none,0.65,0.7710843373493976,0.7444444444444445
+male,group C,associate's degree,standard,none,0.69,0.7228915662650602,0.6555555555555556
+female,group B,associate's degree,standard,none,0.57,0.6265060240963856,0.6444444444444445
+male,group C,some college,standard,none,0.59,0.2891566265060241,0.35555555555555557
+male,group D,some high school,standard,completed,0.74,0.6506024096385542,0.7555555555555555
+male,group E,bachelor's degree,standard,none,0.82,0.5421686746987951,0.5777777777777777
+male,group E,high school,standard,completed,0.81,0.7590361445783133,0.7333333333333333
+female,group B,some college,free/reduced,none,0.74,0.7710843373493976,0.7333333333333333
+female,group B,some college,free/reduced,none,0.58,0.5301204819277109,0.6222222222222222
+male,group D,some high school,free/reduced,completed,0.8,0.7469879518072289,0.7666666666666667
+male,group C,some college,free/reduced,none,0.35,0.13253012048192772,0.18888888888888888
+female,group C,high school,free/reduced,none,0.42,0.5421686746987951,0.5555555555555556
+male,group C,associate's degree,free/reduced,completed,0.6,0.40963855421686746,0.5111111111111111
+male,group E,high school,standard,completed,0.87,0.891566265060241,0.7888888888888889
+male,group B,some high school,standard,completed,0.84,0.7951807228915663,0.7222222222222222
+female,group E,associate's degree,free/reduced,completed,0.83,0.8313253012048193,0.8666666666666667
+female,group C,high school,free/reduced,none,0.34,0.30120481927710846,0.32222222222222224
+male,group B,high school,free/reduced,none,0.66,0.7228915662650602,0.6666666666666666
+male,group B,some high school,standard,completed,0.61,0.46987951807228917,0.5111111111111111
+female,group D,high school,standard,completed,0.56,0.6144578313253012,0.7111111111111111
+male,group B,associate's degree,standard,none,0.87,0.8192771084337349,0.7
+female,group C,some high school,free/reduced,none,0.55,0.5783132530120482,0.5777777777777777
+male,group D,some high school,standard,none,0.86,0.7590361445783133,0.7222222222222222
+female,group B,associate's degree,standard,completed,0.52,0.5903614457831325,0.7
+female,group E,master's degree,free/reduced,none,0.45,0.46987951807228917,0.4888888888888889
+female,group C,some college,standard,none,0.72,0.6626506024096386,0.6777777777777778
+male,group D,high school,standard,none,0.57,0.39759036144578314,0.4888888888888889
+male,group A,some high school,free/reduced,none,0.68,0.6626506024096386,0.6
+female,group C,some college,standard,completed,0.88,0.9397590361445783,0.9333333333333333
+male,group D,some college,standard,none,0.76,0.5662650602409639,0.6222222222222222
+male,group C,associate's degree,standard,none,0.46,0.3132530120481928,0.35555555555555557
+female,group B,bachelor's degree,standard,none,0.67,0.8313253012048193,0.8111111111111111
+male,group E,some high school,standard,none,0.92,0.8433734939759037,0.7555555555555555
+male,group C,bachelor's degree,standard,completed,0.83,0.7831325301204819,0.8222222222222222
+male,group D,associate's degree,standard,none,0.8,0.6987951807228916,0.7444444444444445
+male,group D,bachelor's degree,free/reduced,none,0.63,0.5903614457831325,0.6333333333333333
+female,group D,some high school,standard,completed,0.64,0.5180722891566265,0.7111111111111111
+male,group B,some college,standard,none,0.54,0.42168674698795183,0.45555555555555555
+male,group C,associate's degree,standard,none,0.84,0.7590361445783133,0.7777777777777778
+male,group D,high school,free/reduced,completed,0.73,0.6144578313253012,0.6222222222222222
+female,group E,bachelor's degree,standard,none,0.8,0.7951807228915663,0.8111111111111111
+female,group D,high school,standard,none,0.56,0.42168674698795183,0.5
+male,group E,some college,standard,none,0.59,0.40963855421686746,0.36666666666666664
+male,group D,some high school,standard,none,0.75,0.6867469879518072,0.6555555555555556
+male,group C,associate's degree,standard,none,0.85,0.7108433734939759,0.6777777777777778
+male,group E,associate's degree,standard,none,0.89,0.7108433734939759,0.7111111111111111
+female,group B,high school,standard,completed,0.58,0.6385542168674698,0.6444444444444445
+female,group B,high school,standard,none,0.65,0.5662650602409639,0.5777777777777777
+male,group C,high school,standard,none,0.68,0.5180722891566265,0.4777777777777778
+male,group A,some high school,standard,completed,0.47,0.3855421686746988,0.43333333333333335
+female,group D,some college,free/reduced,none,0.71,0.7951807228915663,0.8111111111111111
+female,group B,some high school,standard,completed,0.6,0.6385542168674698,0.6666666666666666
+male,group D,master's degree,standard,none,0.8,0.7590361445783133,0.6888888888888889
+male,group D,high school,standard,none,0.54,0.42168674698795183,0.4666666666666667
+female,group E,some college,standard,none,0.62,0.6746987951807228,0.6666666666666666
+female,group C,associate's degree,free/reduced,none,0.64,0.6746987951807228,0.6444444444444445
+male,group C,associate's degree,standard,completed,0.78,0.7228915662650602,0.7444444444444445
+female,group B,some college,standard,none,0.7,0.6987951807228916,0.7555555555555555
+female,group C,master's degree,free/reduced,completed,0.65,0.7710843373493976,0.7888888888888889
+female,group C,some high school,free/reduced,completed,0.64,0.7469879518072289,0.7444444444444445
+male,group C,some college,standard,completed,0.79,0.7469879518072289,0.7555555555555555
+female,group C,some high school,free/reduced,none,0.44,0.39759036144578314,0.45555555555555555
+female,group E,high school,standard,none,0.99,0.9156626506024096,0.8888888888888888
+male,group D,high school,standard,none,0.76,0.6746987951807228,0.6444444444444445
+male,group D,some high school,free/reduced,none,0.59,0.30120481927710846,0.34444444444444444
+female,group C,bachelor's degree,standard,none,0.63,0.6987951807228916,0.7888888888888889
+female,group D,high school,standard,none,0.69,0.6626506024096386,0.7444444444444445
+female,group D,associate's degree,standard,completed,0.88,0.9036144578313253,0.9444444444444444
+female,group E,some college,free/reduced,none,0.71,0.7108433734939759,0.6666666666666666
+male,group C,bachelor's degree,standard,none,0.69,0.5542168674698795,0.5666666666666667
+male,group C,some college,standard,none,0.58,0.3855421686746988,0.35555555555555557
+female,group D,associate's degree,free/reduced,none,0.47,0.43373493975903615,0.5333333333333333
+female,group D,some college,standard,none,0.65,0.6385542168674698,0.6777777777777778
+male,group B,some college,standard,completed,0.88,0.8192771084337349,0.7333333333333333
+male,group C,bachelor's degree,standard,none,0.83,0.7349397590361446,0.7
+female,group C,some high school,standard,completed,0.85,0.9036144578313253,0.9222222222222223
+female,group E,high school,standard,completed,0.59,0.5542168674698795,0.7222222222222222
+female,group C,some high school,free/reduced,none,0.65,0.8313253012048193,0.7777777777777778
+male,group B,bachelor's degree,free/reduced,none,0.73,0.46987951807228917,0.5222222222222223
+male,group D,high school,standard,none,0.53,0.42168674698795183,0.35555555555555557
+male,group D,high school,standard,none,0.45,0.37349397590361444,0.4
+female,group D,bachelor's degree,free/reduced,none,0.73,0.7469879518072289,0.8222222222222222
+female,group D,some college,free/reduced,completed,0.7,0.7349397590361446,0.7555555555555555
+female,group B,some high school,standard,none,0.37,0.3493975903614458,0.4
+male,group B,associate's degree,standard,completed,0.81,0.7831325301204819,0.8
+male,group E,associate's degree,standard,completed,0.97,0.7831325301204819,0.8666666666666667
+female,group B,some high school,standard,none,0.67,0.8674698795180723,0.8
+male,group B,bachelor's degree,free/reduced,none,0.88,0.6987951807228916,0.7333333333333333
+male,group E,some high school,standard,completed,0.77,0.7108433734939759,0.7444444444444445
+male,group C,associate's degree,standard,none,0.76,0.6385542168674698,0.6444444444444445
+male,group D,some high school,standard,none,0.86,0.6746987951807228,0.6666666666666666
+male,group C,some high school,standard,completed,0.63,0.5180722891566265,0.5222222222222223
+female,group E,bachelor's degree,standard,none,0.65,0.6746987951807228,0.7222222222222222
+male,group D,high school,free/reduced,completed,0.78,0.7228915662650602,0.7777777777777778
+male,group B,associate's degree,free/reduced,none,0.67,0.5421686746987951,0.5555555555555556
+male,group A,some high school,standard,completed,0.46,0.2891566265060241,0.36666666666666664
+male,group E,associate's degree,standard,completed,0.71,0.6867469879518072,0.6444444444444445
+male,group C,high school,free/reduced,completed,0.4,0.3493975903614458,0.4444444444444444
+male,group D,associate's degree,free/reduced,none,0.9,0.8433734939759037,0.7222222222222222
+male,group A,some college,free/reduced,completed,0.81,0.7349397590361446,0.7888888888888889
+male,group D,some high school,free/reduced,none,0.56,0.4457831325301205,0.4666666666666667
+female,group C,associate's degree,standard,completed,0.67,0.8072289156626506,0.7888888888888889
+male,group B,associate's degree,standard,none,0.8,0.7108433734939759,0.6
+female,group C,associate's degree,standard,completed,0.74,0.6987951807228916,0.8111111111111111
+male,group A,some college,standard,none,0.69,0.6024096385542169,0.6555555555555556
+male,group E,some college,standard,completed,0.99,0.8433734939759037,0.7888888888888889
+male,group C,some high school,standard,none,0.51,0.42168674698795183,0.37777777777777777
+female,group B,associate's degree,free/reduced,none,0.53,0.6506024096385542,0.6333333333333333
+female,group D,high school,free/reduced,none,0.49,0.4819277108433735,0.4666666666666667
+female,group B,associate's degree,standard,none,0.73,0.7108433734939759,0.7777777777777778
+male,group B,bachelor's degree,standard,none,0.66,0.5180722891566265,0.5222222222222223
+male,group D,bachelor's degree,standard,completed,0.67,0.5301204819277109,0.6444444444444445
+female,group C,associate's degree,free/reduced,completed,0.68,0.6024096385542169,0.6555555555555556
+female,group C,bachelor's degree,standard,completed,0.59,0.5662650602409639,0.7222222222222222
+male,group C,high school,standard,none,0.71,0.5903614457831325,0.6111111111111112
+female,group D,master's degree,standard,completed,0.77,0.7831325301204819,0.9
+male,group C,associate's degree,standard,none,0.83,0.6626506024096386,0.7555555555555555
+male,group B,bachelor's degree,standard,none,0.63,0.6506024096385542,0.6555555555555556
+female,group D,associate's degree,free/reduced,none,0.56,0.5783132530120482,0.5888888888888889
+female,group C,high school,free/reduced,completed,0.67,0.7469879518072289,0.8222222222222222
+female,group E,high school,standard,none,0.75,0.8313253012048193,0.7666666666666667
+female,group C,some college,standard,none,0.71,0.7710843373493976,0.7777777777777778
+female,group C,some high school,free/reduced,none,0.43,0.43373493975903615,0.4777777777777778
+female,group C,high school,free/reduced,none,0.41,0.3493975903614458,0.36666666666666664
+female,group C,some college,standard,none,0.82,0.8795180722891566,0.9333333333333333
+male,group C,some college,standard,none,0.61,0.5301204819277109,0.5777777777777777
+male,group A,some college,free/reduced,none,0.28,0.07228915662650602,0.1
+male,group C,associate's degree,standard,completed,0.82,0.6987951807228916,0.7444444444444445
+female,group B,some high school,standard,none,0.41,0.4578313253012048,0.45555555555555555
+male,group C,high school,standard,none,0.71,0.5180722891566265,0.5666666666666667
+male,group C,associate's degree,standard,none,0.47,0.24096385542168675,0.2777777777777778
+male,group E,associate's degree,standard,completed,0.62,0.46987951807228917,0.4777777777777778
+male,group B,associate's degree,standard,none,0.9,0.7349397590361446,0.7888888888888889
+female,group C,bachelor's degree,standard,none,0.83,0.9156626506024096,0.9444444444444444
+female,group B,some college,free/reduced,none,0.61,0.6144578313253012,0.6222222222222222
+male,group D,some high school,standard,completed,0.76,0.6385542168674698,0.6555555555555556
+male,group C,associate's degree,standard,none,0.49,0.40963855421686746,0.36666666666666664
+female,group B,some high school,free/reduced,none,0.24,0.25301204819277107,0.18888888888888888
+female,group D,some high school,free/reduced,completed,0.35,0.4578313253012048,0.5555555555555556
+male,group C,high school,free/reduced,none,0.58,0.5301204819277109,0.4666666666666667
+female,group C,high school,standard,none,0.61,0.6746987951807228,0.5888888888888889
+female,group B,high school,standard,completed,0.69,0.7108433734939759,0.7111111111111111
+male,group D,associate's degree,standard,completed,0.67,0.6626506024096386,0.6333333333333333
+male,group D,some college,standard,none,0.79,0.6746987951807228,0.6333333333333333
+female,group C,high school,standard,none,0.72,0.7590361445783133,0.7222222222222222
+male,group B,some college,standard,none,0.62,0.5301204819277109,0.5222222222222223
+female,group C,bachelor's degree,standard,completed,0.77,0.927710843373494,0.9444444444444444
+male,group D,high school,free/reduced,none,0.75,0.6867469879518072,0.6222222222222222
+male,group E,associate's degree,standard,none,0.87,0.6867469879518072,0.7333333333333333
+female,group B,bachelor's degree,standard,none,0.52,0.5783132530120482,0.6555555555555556
+male,group E,some college,standard,none,0.66,0.4819277108433735,0.4666666666666667
+female,group C,some college,standard,completed,0.63,0.7349397590361446,0.7777777777777778
+female,group C,associate's degree,standard,none,0.46,0.4939759036144578,0.5222222222222223
+female,group C,some college,standard,none,0.59,0.6506024096385542,0.6666666666666666
+female,group B,bachelor's degree,standard,none,0.61,0.6626506024096386,0.6666666666666666
+male,group A,associate's degree,standard,none,0.63,0.5301204819277109,0.5666666666666667
+female,group C,some college,free/reduced,completed,0.42,0.5903614457831325,0.6555555555555556
+male,group D,some college,free/reduced,none,0.59,0.5421686746987951,0.5666666666666667
+female,group D,some college,standard,none,0.8,0.8795180722891566,0.8777777777777778
+female,group B,high school,standard,none,0.58,0.5421686746987951,0.5444444444444444
+male,group B,some high school,standard,completed,0.85,0.8072289156626506,0.7555555555555555
+female,group C,some college,standard,none,0.52,0.4939759036144578,0.5333333333333333
+female,group D,some high school,free/reduced,none,0.27,0.20481927710843373,0.24444444444444444
+male,group C,some college,standard,none,0.59,0.5180722891566265,0.5333333333333333
+male,group A,bachelor's degree,free/reduced,completed,0.49,0.4939759036144578,0.5555555555555556
+male,group C,high school,standard,completed,0.69,0.4939759036144578,0.4777777777777778
+male,group C,bachelor's degree,free/reduced,none,0.61,0.5903614457831325,0.5666666666666667
+female,group A,some high school,free/reduced,none,0.44,0.5662650602409639,0.5333333333333333
+female,group D,some high school,standard,none,0.73,0.8072289156626506,0.8333333333333334
+male,group E,some college,standard,none,0.84,0.7228915662650602,0.6777777777777778
+female,group C,some college,free/reduced,completed,0.45,0.6746987951807228,0.6666666666666666
+male,group D,some high school,standard,none,0.74,0.6867469879518072,0.6888888888888889
+female,group D,some college,standard,completed,0.82,0.963855421686747,0.9555555555555556
+female,group D,bachelor's degree,standard,none,0.59,0.6385542168674698,0.7
+male,group E,associate's degree,free/reduced,none,0.46,0.3132530120481928,0.34444444444444444
+female,group D,some high school,standard,none,0.8,0.8795180722891566,0.8
+female,group D,master's degree,free/reduced,completed,0.85,0.9397590361445783,1.0
+female,group A,some high school,standard,none,0.71,0.7951807228915663,0.7444444444444445
+male,group A,bachelor's degree,standard,none,0.66,0.5662650602409639,0.5777777777777777
+female,group B,associate's degree,standard,none,0.8,0.8313253012048193,0.8111111111111111
+male,group C,associate's degree,standard,completed,0.87,1.0,0.9444444444444444
+male,group C,master's degree,free/reduced,none,0.79,0.7710843373493976,0.6777777777777778
+female,group E,some high school,free/reduced,none,0.38,0.3855421686746988,0.3888888888888889
+female,group A,some high school,free/reduced,none,0.38,0.3132530120481928,0.36666666666666664
+female,group E,some college,standard,none,0.67,0.7108433734939759,0.7222222222222222
+female,group E,bachelor's degree,standard,none,0.64,0.6746987951807228,0.6666666666666666
+female,group C,associate's degree,free/reduced,none,0.57,0.7349397590361446,0.6333333333333333
+female,group D,high school,standard,none,0.62,0.5662650602409639,0.6
+male,group D,master's degree,standard,none,0.73,0.6385542168674698,0.7222222222222222
+male,group E,some high school,free/reduced,completed,0.73,0.6024096385542169,0.5444444444444444
+female,group D,some college,standard,none,0.77,0.6144578313253012,0.7444444444444445
+male,group E,some college,standard,none,0.76,0.6024096385542169,0.6333333333333333
+male,group C,associate's degree,standard,completed,0.57,0.4457831325301205,0.5111111111111111
+female,group C,some high school,standard,completed,0.65,0.6867469879518072,0.7444444444444445
+male,group A,high school,free/reduced,none,0.48,0.3373493975903614,0.34444444444444444
+female,group B,high school,free/reduced,none,0.5,0.6024096385542169,0.5888888888888889
+female,group C,associate's degree,standard,none,0.85,0.8674698795180723,0.9444444444444444
+male,group B,some high school,standard,none,0.74,0.5542168674698795,0.5222222222222223
+male,group D,some high school,standard,none,0.6,0.5060240963855421,0.4888888888888889
+female,group C,some high school,standard,completed,0.59,0.4457831325301205,0.6333333333333333
+male,group A,some college,standard,none,0.53,0.3132530120481928,0.36666666666666664
+female,group A,some college,free/reduced,none,0.49,0.5783132530120482,0.5
+female,group D,high school,standard,completed,0.88,0.9879518072289156,1.0
+female,group C,high school,standard,none,0.54,0.5060240963855421,0.5777777777777777
+female,group C,some high school,standard,none,0.63,0.6746987951807228,0.6444444444444445
+male,group B,associate's degree,standard,completed,0.65,0.5783132530120482,0.5888888888888889
+female,group B,associate's degree,standard,none,0.82,0.7590361445783133,0.7444444444444445
+female,group D,high school,free/reduced,completed,0.52,0.4819277108433735,0.5111111111111111
+male,group D,associate's degree,standard,completed,0.87,0.8072289156626506,0.8333333333333334
+female,group D,master's degree,standard,completed,0.7,0.6506024096385542,0.7111111111111111
+male,group E,some college,standard,completed,0.84,0.7951807228915663,0.7555555555555555
+male,group D,associate's degree,standard,none,0.71,0.5903614457831325,0.5555555555555556
+male,group B,some high school,standard,completed,0.63,0.6024096385542169,0.6333333333333333
+female,group C,bachelor's degree,free/reduced,completed,0.51,0.6626506024096386,0.7666666666666667
+male,group E,high school,standard,none,0.84,0.6746987951807228,0.6555555555555556
+male,group C,bachelor's degree,standard,completed,0.71,0.6867469879518072,0.6444444444444445
+male,group C,associate's degree,standard,none,0.74,0.6746987951807228,0.6333333333333333
+male,group D,some college,standard,none,0.68,0.5060240963855421,0.5777777777777777
+male,group E,high school,free/reduced,completed,0.57,0.46987951807228917,0.4888888888888889
+female,group C,associate's degree,free/reduced,completed,0.82,0.9156626506024096,0.9222222222222223
+female,group D,high school,standard,completed,0.57,0.4939759036144578,0.6
+female,group D,master's degree,free/reduced,completed,0.47,0.4939759036144578,0.6333333333333333
+female,group A,some high school,standard,completed,0.59,0.8192771084337349,0.7777777777777778
+male,group B,some college,free/reduced,none,0.41,0.26506024096385544,0.26666666666666666
+female,group C,some college,free/reduced,none,0.62,0.6024096385542169,0.5777777777777777
+male,group C,bachelor's degree,standard,none,0.86,0.7951807228915663,0.8444444444444444
+male,group C,some high school,free/reduced,none,0.69,0.6506024096385542,0.6111111111111112
+male,group A,some high school,free/reduced,none,0.65,0.5060240963855421,0.4777777777777778
+male,group C,some high school,free/reduced,none,0.68,0.5542168674698795,0.4888888888888889
+male,group C,associate's degree,free/reduced,none,0.64,0.5903614457831325,0.5444444444444444
+female,group C,high school,standard,none,0.61,0.6626506024096386,0.6666666666666666
+male,group C,high school,standard,none,0.61,0.46987951807228917,0.5
+female,group A,some high school,free/reduced,none,0.47,0.5060240963855421,0.4444444444444444
+male,group C,some high school,standard,none,0.73,0.5903614457831325,0.6222222222222222
+male,group C,some college,free/reduced,completed,0.5,0.37349397590361444,0.4777777777777778
+male,group D,associate's degree,standard,none,0.75,0.6144578313253012,0.6
+male,group D,associate's degree,free/reduced,none,0.75,0.5903614457831325,0.7
+male,group C,high school,standard,none,0.7,0.46987951807228917,0.45555555555555555
+male,group D,some high school,standard,completed,0.89,0.8554216867469879,0.8
+female,group C,some college,standard,completed,0.67,0.7710843373493976,0.7666666666666667
+female,group D,high school,standard,none,0.78,0.7710843373493976,0.7777777777777778
+female,group A,some high school,free/reduced,none,0.59,0.6746987951807228,0.6555555555555556
+female,group B,associate's degree,standard,none,0.73,0.7951807228915663,0.7333333333333333
+male,group A,some high school,free/reduced,none,0.79,0.7831325301204819,0.7
+female,group C,some high school,standard,completed,0.67,0.6867469879518072,0.7444444444444445
+male,group D,some college,free/reduced,none,0.69,0.5903614457831325,0.5555555555555556
+male,group C,high school,standard,completed,0.86,0.7710843373493976,0.7777777777777778
+male,group B,high school,standard,none,0.47,0.3493975903614458,0.35555555555555557
+male,group B,associate's degree,standard,none,0.81,0.6746987951807228,0.6888888888888889
+female,group C,some college,free/reduced,completed,0.64,0.8192771084337349,0.8333333333333334
+female,group E,some college,standard,none,1.0,0.9036144578313253,0.9666666666666667
+female,group C,associate's degree,free/reduced,none,0.65,0.7228915662650602,0.7111111111111111
+male,group C,some college,free/reduced,none,0.65,0.4939759036144578,0.43333333333333335
+female,group C,associate's degree,free/reduced,none,0.53,0.5301204819277109,0.5777777777777777
+male,group C,bachelor's degree,free/reduced,none,0.37,0.46987951807228917,0.4111111111111111
+female,group D,bachelor's degree,standard,none,0.79,0.8674698795180723,0.8777777777777778
+male,group D,associate's degree,free/reduced,none,0.53,0.4457831325301205,0.4222222222222222
+female,group E,bachelor's degree,standard,none,1.0,1.0,1.0
+male,group B,high school,standard,completed,0.72,0.5783132530120482,0.6444444444444445
+male,group C,bachelor's degree,free/reduced,none,0.53,0.4939759036144578,0.5
+male,group B,some college,free/reduced,none,0.54,0.4457831325301205,0.3888888888888889
+female,group E,some college,standard,none,0.71,0.6385542168674698,0.7333333333333333
+female,group C,some college,free/reduced,none,0.77,0.8795180722891566,0.9
+male,group A,bachelor's degree,standard,completed,0.75,0.4939759036144578,0.5777777777777777
+female,group C,some college,standard,none,0.84,0.8433734939759037,0.9
+female,group D,associate's degree,free/reduced,none,0.26,0.1686746987951807,0.3111111111111111
+male,group A,high school,free/reduced,completed,0.72,0.6024096385542169,0.6111111111111112
+female,group A,high school,free/reduced,completed,0.77,0.8554216867469879,0.8333333333333334
+male,group C,some college,standard,none,0.91,0.6867469879518072,0.7333333333333333
+female,group C,associate's degree,standard,completed,0.83,0.8192771084337349,0.8888888888888888
+female,group C,high school,standard,none,0.63,0.6265060240963856,0.7111111111111111
+female,group C,associate's degree,standard,completed,0.68,0.8313253012048193,0.8222222222222222
+female,group D,some high school,standard,none,0.59,0.6024096385542169,0.5666666666666667
+female,group B,associate's degree,standard,completed,0.9,0.8795180722891566,0.9
+female,group D,bachelor's degree,standard,completed,0.71,0.7108433734939759,0.8111111111111111
+male,group E,bachelor's degree,standard,completed,0.76,0.5421686746987951,0.6222222222222222
+male,group D,associate's degree,standard,none,0.8,0.6144578313253012,0.6888888888888889
+female,group D,master's degree,standard,none,0.55,0.5662650602409639,0.6666666666666666
+male,group E,associate's degree,standard,none,0.76,0.6506024096385542,0.6333333333333333
+male,group B,high school,standard,completed,0.73,0.6506024096385542,0.6444444444444445
+female,group D,associate's degree,free/reduced,none,0.52,0.5060240963855421,0.5111111111111111
+male,group C,some college,free/reduced,none,0.68,0.6144578313253012,0.5666666666666667
+male,group A,high school,standard,none,0.59,0.42168674698795183,0.4
+female,group B,associate's degree,standard,none,0.49,0.42168674698795183,0.4888888888888889
+male,group C,high school,standard,none,0.7,0.6867469879518072,0.6777777777777778
+male,group D,some college,free/reduced,none,0.61,0.3614457831325301,0.5111111111111111
+female,group C,associate's degree,free/reduced,none,0.6,0.6987951807228916,0.7111111111111111
+male,group B,some high school,standard,completed,0.64,0.43373493975903615,0.5222222222222223
+male,group A,associate's degree,free/reduced,completed,0.79,0.7831325301204819,0.8
+female,group A,associate's degree,free/reduced,none,0.65,0.8192771084337349,0.7333333333333333
+female,group C,associate's degree,standard,none,0.64,0.5662650602409639,0.6666666666666666
+female,group C,some college,standard,none,0.83,0.7951807228915663,0.8888888888888888
+female,group C,bachelor's degree,standard,none,0.81,0.8554216867469879,0.8888888888888888
+female,group B,high school,standard,none,0.54,0.5662650602409639,0.6444444444444445
+male,group D,high school,standard,completed,0.68,0.5662650602409639,0.6222222222222222
+female,group C,some college,standard,none,0.54,0.37349397590361444,0.4666666666666667
+female,group D,some college,free/reduced,completed,0.59,0.7349397590361446,0.7333333333333333
+female,group B,some high school,standard,none,0.66,0.6265060240963856,0.6444444444444445
+male,group E,some college,standard,none,0.76,0.6506024096385542,0.6888888888888889
+female,group D,master's degree,standard,none,0.74,0.7469879518072289,0.8
+female,group B,associate's degree,standard,completed,0.94,0.8433734939759037,0.9111111111111111
+male,group C,some college,free/reduced,none,0.63,0.5301204819277109,0.4888888888888889
+female,group E,associate's degree,standard,completed,0.95,0.8674698795180723,0.9111111111111111
+female,group D,master's degree,free/reduced,none,0.4,0.5060240963855421,0.4888888888888889
+female,group B,some high school,standard,none,0.82,0.7831325301204819,0.7777777777777778
+male,group A,high school,standard,none,0.68,0.6385542168674698,0.6222222222222222
+male,group B,bachelor's degree,free/reduced,none,0.55,0.5060240963855421,0.4888888888888889
+male,group C,master's degree,standard,none,0.79,0.7349397590361446,0.7444444444444445
+female,group C,bachelor's degree,standard,none,0.86,0.9036144578313253,0.8555555555555555
+male,group D,some college,standard,none,0.76,0.6506024096385542,0.7
+male,group A,some high school,standard,none,0.64,0.39759036144578314,0.36666666666666664
+male,group D,some high school,free/reduced,none,0.62,0.3855421686746988,0.4666666666666667
+female,group B,some high school,standard,completed,0.54,0.5301204819277109,0.5777777777777777
+female,group B,master's degree,free/reduced,completed,0.77,0.963855421686747,0.9333333333333333
+female,group C,some high school,standard,completed,0.76,0.8433734939759037,0.8333333333333334
+female,group D,some college,standard,none,0.74,0.8674698795180723,0.8222222222222222
+female,group E,some college,standard,completed,0.66,0.6867469879518072,0.7
+female,group D,some high school,standard,completed,0.66,0.7349397590361446,0.7555555555555555
+female,group B,high school,free/reduced,completed,0.67,0.7349397590361446,0.7666666666666667
+male,group D,some college,standard,none,0.71,0.3855421686746988,0.4666666666666667
+female,group C,associate's degree,standard,none,0.91,0.8313253012048193,0.8222222222222222
+male,group D,bachelor's degree,standard,none,0.69,0.4939759036144578,0.5222222222222223
+male,group C,master's degree,free/reduced,none,0.54,0.5060240963855421,0.4444444444444444
+male,group C,high school,standard,completed,0.53,0.42168674698795183,0.43333333333333335
+male,group E,some college,standard,none,0.68,0.5180722891566265,0.5444444444444444
+male,group C,some high school,free/reduced,completed,0.56,0.5301204819277109,0.5555555555555556
+female,group C,high school,free/reduced,none,0.36,0.43373493975903615,0.36666666666666664
+female,group D,bachelor's degree,free/reduced,none,0.29,0.2891566265060241,0.4111111111111111
+female,group C,associate's degree,standard,none,0.62,0.6867469879518072,0.6666666666666666
+female,group C,associate's degree,standard,completed,0.68,0.6024096385542169,0.7
+female,group C,some high school,standard,none,0.47,0.4457831325301205,0.4777777777777778
+male,group E,associate's degree,standard,completed,0.62,0.5301204819277109,0.5333333333333333
+female,group E,associate's degree,standard,completed,0.79,0.8554216867469879,0.9333333333333333
+male,group B,high school,standard,completed,0.73,0.6265060240963856,0.6444444444444445
+female,group C,bachelor's degree,free/reduced,completed,0.66,0.7951807228915663,0.8111111111111111
+male,group C,associate's degree,standard,completed,0.51,0.5180722891566265,0.5333333333333333
+female,group D,high school,standard,none,0.51,0.5903614457831325,0.5777777777777777
+male,group E,bachelor's degree,standard,completed,0.85,0.5903614457831325,0.6777777777777778
+male,group A,associate's degree,standard,completed,0.97,0.9036144578313253,0.8444444444444444
+male,group C,high school,standard,completed,0.75,0.6265060240963856,0.6444444444444445
+male,group D,associate's degree,free/reduced,completed,0.79,0.7831325301204819,0.7777777777777778
+female,group C,associate's degree,standard,none,0.81,0.7228915662650602,0.7666666666666667
+female,group D,associate's degree,standard,none,0.82,0.9397590361445783,0.8777777777777778
+female,group D,master's degree,standard,none,0.64,0.5542168674698795,0.6222222222222222
+male,group E,some high school,free/reduced,completed,0.78,0.7951807228915663,0.7777777777777778
+female,group A,some high school,standard,completed,0.92,1.0,0.9666666666666667
+male,group C,high school,standard,completed,0.72,0.6024096385542169,0.6
+female,group C,high school,free/reduced,none,0.62,0.6024096385542169,0.6
+male,group C,master's degree,standard,none,0.79,0.6626506024096386,0.6555555555555556
+male,group C,some high school,free/reduced,none,0.79,0.7108433734939759,0.6111111111111112
+male,group B,bachelor's degree,free/reduced,completed,0.87,0.8795180722891566,0.8666666666666667
+female,group B,associate's degree,standard,none,0.4,0.37349397590361444,0.4444444444444444
+male,group D,some college,free/reduced,none,0.77,0.5421686746987951,0.6
+male,group E,associate's degree,standard,none,0.53,0.3373493975903614,0.3333333333333333
+female,group C,some college,free/reduced,none,0.32,0.26506024096385544,0.25555555555555554
+female,group C,associate's degree,standard,completed,0.55,0.6626506024096386,0.7666666666666667
+male,group C,master's degree,free/reduced,none,0.61,0.6024096385542169,0.6222222222222222
+female,group B,associate's degree,free/reduced,none,0.53,0.6385542168674698,0.6666666666666666
+male,group D,some high school,standard,none,0.73,0.5903614457831325,0.5777777777777777
+female,group D,some college,standard,completed,0.74,0.6987951807228916,0.7666666666666667
+female,group C,some college,standard,none,0.63,0.6867469879518072,0.7111111111111111
+male,group C,bachelor's degree,standard,completed,0.96,0.8795180722891566,0.9111111111111111
+female,group D,some college,free/reduced,completed,0.63,0.7590361445783133,0.7777777777777778
+male,group B,bachelor's degree,free/reduced,none,0.48,0.40963855421686746,0.4
+male,group B,associate's degree,standard,none,0.48,0.3132530120481928,0.3888888888888889
+female,group E,bachelor's degree,free/reduced,completed,0.92,1.0,1.0
+female,group D,master's degree,free/reduced,completed,0.61,0.6506024096385542,0.7555555555555555
+male,group B,high school,free/reduced,none,0.63,0.37349397590361444,0.4111111111111111
+male,group D,bachelor's degree,free/reduced,none,0.68,0.6144578313253012,0.6333333333333333
+male,group B,some college,standard,completed,0.71,0.6987951807228916,0.6666666666666666
+male,group A,bachelor's degree,standard,none,0.91,0.9518072289156626,0.9111111111111111
+female,group C,some college,standard,none,0.53,0.5421686746987951,0.5111111111111111
+female,group C,high school,free/reduced,completed,0.5,0.5903614457831325,0.6
+female,group E,high school,standard,none,0.74,0.7710843373493976,0.6777777777777778
+male,group A,associate's degree,free/reduced,completed,0.4,0.4578313253012048,0.4777777777777778
+male,group A,some college,standard,completed,0.61,0.40963855421686746,0.4666666666666667
+female,group B,high school,standard,none,0.81,0.891566265060241,0.8777777777777778
+female,group B,some college,free/reduced,completed,0.48,0.46987951807228917,0.5333333333333333
+female,group D,master's degree,standard,none,0.53,0.5301204819277109,0.6444444444444445
+female,group D,some high school,standard,none,0.81,0.963855421686747,0.9555555555555556
+female,group E,some high school,standard,none,0.77,0.7469879518072289,0.7777777777777778
+female,group D,bachelor's degree,free/reduced,none,0.63,0.6746987951807228,0.7555555555555555
+female,group D,associate's degree,standard,completed,0.73,0.6987951807228916,0.7777777777777778
+female,group D,some college,standard,none,0.69,0.7228915662650602,0.7444444444444445
+female,group C,associate's degree,standard,none,0.65,0.7108433734939759,0.7333333333333333
+female,group A,high school,standard,none,0.55,0.6746987951807228,0.7
+female,group C,bachelor's degree,free/reduced,none,0.44,0.5542168674698795,0.5777777777777777
+female,group C,some college,standard,none,0.54,0.5662650602409639,0.6111111111111112
+female,group A,some high school,standard,none,0.48,0.5903614457831325,0.6111111111111112
+male,group C,some college,free/reduced,none,0.58,0.4819277108433735,0.4888888888888889
+male,group A,some high school,standard,none,0.71,0.5421686746987951,0.4444444444444444
+male,group E,bachelor's degree,standard,none,0.68,0.6144578313253012,0.6
+female,group E,high school,standard,none,0.74,0.7108433734939759,0.7
+female,group C,bachelor's degree,standard,completed,0.92,1.0,0.9888888888888889
+female,group C,bachelor's degree,standard,completed,0.56,0.7469879518072289,0.6888888888888889
+male,group B,high school,free/reduced,none,0.3,0.08433734939759036,0.05555555555555555
+male,group A,some high school,standard,none,0.53,0.4457831325301205,0.4222222222222222
+female,group D,high school,standard,none,0.69,0.7228915662650602,0.7
+female,group D,some high school,standard,none,0.65,0.7831325301204819,0.7888888888888889
+female,group D,master's degree,standard,none,0.54,0.5180722891566265,0.5888888888888889
+female,group C,high school,standard,none,0.29,0.14457831325301204,0.2222222222222222
+female,group E,some college,standard,none,0.76,0.7349397590361446,0.7777777777777778
+male,group D,high school,free/reduced,none,0.6,0.4819277108433735,0.45555555555555555
+male,group D,master's degree,free/reduced,completed,0.84,0.8674698795180723,0.8888888888888888
+male,group C,some high school,standard,none,0.75,0.6626506024096386,0.5777777777777777
+female,group C,associate's degree,standard,none,0.85,0.8072289156626506,0.8
+female,group C,master's degree,free/reduced,none,0.4,0.4939759036144578,0.4888888888888889
+female,group E,some college,standard,none,0.61,0.5662650602409639,0.5777777777777777
+female,group B,associate's degree,standard,none,0.58,0.5542168674698795,0.6111111111111112
+male,group D,some college,free/reduced,completed,0.69,0.5180722891566265,0.5888888888888889
+female,group C,some college,standard,none,0.58,0.5060240963855421,0.6222222222222222
+male,group C,bachelor's degree,standard,completed,0.94,0.8795180722891566,0.9
+female,group C,associate's degree,standard,none,0.65,0.7228915662650602,0.7111111111111111
+female,group A,associate's degree,standard,none,0.82,0.9156626506024096,0.9222222222222223
+female,group C,high school,standard,none,0.6,0.6144578313253012,0.6888888888888889
+female,group E,bachelor's degree,standard,none,0.37,0.3373493975903614,0.3111111111111111
+male,group D,bachelor's degree,standard,none,0.88,0.7349397590361446,0.8111111111111111
+male,group D,master's degree,standard,none,0.95,0.7710843373493976,0.8222222222222222
+male,group C,associate's degree,free/reduced,completed,0.65,0.6746987951807228,0.6444444444444445
+female,group C,high school,free/reduced,none,0.35,0.5301204819277109,0.4888888888888889
+male,group B,bachelor's degree,free/reduced,none,0.62,0.5542168674698795,0.5111111111111111
+male,group C,high school,free/reduced,completed,0.58,0.40963855421686746,0.4666666666666667
+male,group A,some college,standard,completed,1.0,0.9518072289156626,0.8444444444444444
+female,group E,bachelor's degree,free/reduced,none,0.61,0.4939759036144578,0.5777777777777777
+male,group D,some college,standard,completed,1.0,0.963855421686747,0.9888888888888889
+male,group B,associate's degree,free/reduced,completed,0.69,0.6385542168674698,0.5888888888888889
+male,group D,associate's degree,standard,none,0.61,0.37349397590361444,0.4
+male,group D,some college,free/reduced,none,0.49,0.4819277108433735,0.4
+female,group C,some high school,standard,completed,0.44,0.40963855421686746,0.5
+male,group D,some college,standard,none,0.67,0.5662650602409639,0.6666666666666666
+male,group B,high school,standard,none,0.79,0.5180722891566265,0.6111111111111112
+female,group B,bachelor's degree,standard,completed,0.66,0.6867469879518072,0.7888888888888889
+female,group C,high school,standard,none,0.75,0.8554216867469879,0.8333333333333334
+male,group D,some high school,standard,none,0.84,0.8072289156626506,0.7777777777777778
+male,group A,high school,standard,none,0.71,0.6867469879518072,0.6
+female,group B,high school,free/reduced,completed,0.67,0.7590361445783133,0.7888888888888889
+female,group D,some high school,standard,completed,0.8,0.9036144578313253,0.8666666666666667
+male,group E,some college,standard,none,0.86,0.7108433734939759,0.7111111111111111
+female,group D,associate's degree,standard,none,0.76,0.6867469879518072,0.7
+male,group D,high school,standard,none,0.41,0.42168674698795183,0.45555555555555555
+female,group D,associate's degree,free/reduced,completed,0.74,0.8554216867469879,0.8888888888888888
+female,group B,some high school,free/reduced,none,0.72,0.7710843373493976,0.7666666666666667
+female,group E,high school,standard,completed,0.74,0.7469879518072289,0.7777777777777778
+male,group B,high school,standard,none,0.7,0.5783132530120482,0.5555555555555556
+female,group B,bachelor's degree,standard,completed,0.65,0.7710843373493976,0.7888888888888889
+female,group D,associate's degree,standard,none,0.59,0.6385542168674698,0.6111111111111112
+female,group E,high school,free/reduced,none,0.64,0.5421686746987951,0.6444444444444445
+female,group B,high school,standard,none,0.5,0.43373493975903615,0.5
+female,group D,some college,standard,completed,0.69,0.7469879518072289,0.7888888888888889
+male,group C,some high school,free/reduced,completed,0.51,0.46987951807228917,0.4777777777777778
+female,group A,high school,standard,completed,0.68,0.7590361445783133,0.7333333333333333
+female,group D,some college,standard,completed,0.85,0.8313253012048193,0.9777777777777777
+female,group A,associate's degree,standard,completed,0.65,0.6385542168674698,0.7111111111111111
+female,group B,some high school,standard,none,0.73,0.7469879518072289,0.7666666666666667
+female,group B,some college,standard,none,0.62,0.6024096385542169,0.6333333333333333
+male,group C,associate's degree,free/reduced,none,0.77,0.6024096385542169,0.6
+male,group D,some high school,standard,none,0.69,0.5903614457831325,0.5666666666666667
+female,group D,associate's degree,free/reduced,none,0.43,0.5180722891566265,0.5333333333333333
+male,group D,associate's degree,standard,none,0.9,0.8433734939759037,0.8333333333333334
+male,group C,some college,free/reduced,none,0.74,0.7228915662650602,0.7
+male,group C,some high school,standard,none,0.73,0.5903614457831325,0.5888888888888889
+female,group D,some college,free/reduced,none,0.55,0.6506024096385542,0.6555555555555556
+female,group C,high school,standard,none,0.65,0.6265060240963856,0.6333333333333333
+male,group D,associate's degree,standard,none,0.8,0.5542168674698795,0.5888888888888889
+female,group C,some high school,free/reduced,completed,0.5,0.5180722891566265,0.5555555555555556
+female,group C,some college,free/reduced,completed,0.63,0.6746987951807228,0.6777777777777778
+female,group B,bachelor's degree,free/reduced,none,0.77,0.8192771084337349,0.8555555555555555
+male,group C,some college,standard,none,0.73,0.6867469879518072,0.5666666666666667
+male,group D,associate's degree,standard,completed,0.81,0.6626506024096386,0.7444444444444445
+female,group C,high school,free/reduced,none,0.66,0.7108433734939759,0.6444444444444445
+male,group D,associate's degree,free/reduced,none,0.52,0.4819277108433735,0.4444444444444444
+female,group C,some college,standard,none,0.69,0.7349397590361446,0.7333333333333333
+female,group C,associate's degree,standard,completed,0.65,0.8072289156626506,0.8222222222222222
+female,group D,high school,standard,completed,0.69,0.7228915662650602,0.7555555555555555
+female,group B,some college,standard,completed,0.5,0.5662650602409639,0.6222222222222222
+female,group E,some college,standard,completed,0.73,0.7349397590361446,0.7333333333333333
+female,group C,some high school,standard,completed,0.7,0.7831325301204819,0.7333333333333333
+male,group D,associate's degree,free/reduced,none,0.81,0.6987951807228916,0.7555555555555555
+male,group D,some college,free/reduced,none,0.63,0.5301204819277109,0.5555555555555556
+female,group D,high school,standard,none,0.67,0.6626506024096386,0.7111111111111111
+male,group B,high school,standard,none,0.6,0.6144578313253012,0.5555555555555556
+male,group B,high school,standard,none,0.62,0.4578313253012048,0.4888888888888889
+female,group C,some high school,free/reduced,completed,0.29,0.27710843373493976,0.37777777777777777
+male,group B,some college,standard,completed,0.62,0.5903614457831325,0.6444444444444445
+female,group E,master's degree,standard,completed,0.94,0.9879518072289156,1.0
+male,group E,some college,standard,completed,0.85,0.6987951807228916,0.6444444444444445
+male,group D,associate's degree,free/reduced,none,0.77,0.7349397590361446,0.7
+male,group A,high school,free/reduced,none,0.53,0.4939759036144578,0.37777777777777777
+male,group E,some college,free/reduced,none,0.93,0.8795180722891566,0.8111111111111111
+female,group C,associate's degree,standard,none,0.49,0.43373493975903615,0.4777777777777778
+female,group E,associate's degree,free/reduced,none,0.73,0.7108433734939759,0.7555555555555555
+female,group C,bachelor's degree,free/reduced,completed,0.66,0.6867469879518072,0.7888888888888889
+female,group D,associate's degree,standard,none,0.77,0.7228915662650602,0.7
+female,group C,some high school,standard,none,0.49,0.5542168674698795,0.5111111111111111
+female,group D,some college,free/reduced,none,0.79,0.8674698795180723,0.8444444444444444
+female,group C,associate's degree,standard,completed,0.75,0.7831325301204819,0.8888888888888888
+female,group A,bachelor's degree,standard,none,0.59,0.6626506024096386,0.6666666666666666
+female,group D,associate's degree,standard,completed,0.57,0.7349397590361446,0.7666666666666667
+male,group C,high school,free/reduced,none,0.66,0.5903614457831325,0.5444444444444444
+female,group E,bachelor's degree,standard,completed,0.79,0.7710843373493976,0.8
+female,group B,some high school,standard,none,0.57,0.6024096385542169,0.6888888888888889
+male,group A,bachelor's degree,standard,completed,0.87,0.8072289156626506,0.8555555555555555
+female,group D,some college,standard,none,0.63,0.5662650602409639,0.6333333333333333
+female,group B,some high school,free/reduced,completed,0.59,0.5542168674698795,0.6
+male,group A,bachelor's degree,free/reduced,none,0.62,0.6626506024096386,0.6111111111111112
+male,group D,high school,standard,none,0.46,0.20481927710843373,0.28888888888888886
+male,group C,some college,standard,none,0.66,0.5060240963855421,0.4666666666666667
+male,group D,high school,standard,none,0.89,0.8433734939759037,0.7666666666666667
+female,group D,associate's degree,free/reduced,completed,0.42,0.5301204819277109,0.5333333333333333
+male,group C,some college,standard,completed,0.93,0.8072289156626506,0.8888888888888888
+female,group E,some high school,standard,completed,0.8,0.8192771084337349,0.8333333333333334
+female,group D,some college,standard,none,0.98,1.0,0.9888888888888889
+male,group D,master's degree,standard,none,0.81,0.7710843373493976,0.8222222222222222
+female,group B,some high school,standard,completed,0.6,0.6385542168674698,0.7111111111111111
+female,group B,associate's degree,free/reduced,completed,0.76,0.927710843373494,0.8555555555555555
+male,group C,associate's degree,standard,completed,0.73,0.7349397590361446,0.6888888888888889
+female,group C,associate's degree,standard,completed,0.96,0.9518072289156626,0.9888888888888889
+female,group C,high school,standard,none,0.76,0.7108433734939759,0.7111111111111111
+male,group E,associate's degree,free/reduced,completed,0.91,0.6746987951807228,0.7777777777777778
+female,group C,some college,free/reduced,none,0.62,0.6626506024096386,0.6666666666666666
+male,group D,some high school,free/reduced,completed,0.55,0.5060240963855421,0.5444444444444444
+female,group B,some high school,free/reduced,completed,0.74,0.8795180722891566,0.8666666666666667
+male,group C,high school,standard,none,0.5,0.37349397590361444,0.35555555555555557
+male,group B,some college,standard,none,0.47,0.3132530120481928,0.34444444444444444
+male,group E,some college,standard,completed,0.81,0.6867469879518072,0.6777777777777778
+female,group E,associate's degree,standard,completed,0.65,0.6987951807228916,0.7444444444444445
+male,group E,some high school,standard,completed,0.68,0.40963855421686746,0.5222222222222223
+female,group D,high school,free/reduced,none,0.73,0.9036144578313253,0.8222222222222222
+male,group C,some college,standard,none,0.53,0.26506024096385544,0.3
+female,group B,associate's degree,free/reduced,completed,0.68,0.7228915662650602,0.7777777777777778
+male,group A,some high school,free/reduced,none,0.55,0.3493975903614458,0.36666666666666664
+female,group C,some college,standard,completed,0.87,0.8674698795180723,0.9333333333333333
+male,group D,some high school,standard,none,0.55,0.3614457831325301,0.37777777777777777
+female,group E,some college,free/reduced,none,0.53,0.4939759036144578,0.5222222222222223
+male,group C,master's degree,standard,none,0.67,0.4819277108433735,0.5444444444444444
+male,group C,associate's degree,standard,none,0.92,0.7469879518072289,0.8222222222222222
+female,group B,some college,free/reduced,completed,0.53,0.5903614457831325,0.7
+male,group D,associate's degree,standard,none,0.81,0.6506024096385542,0.7
+male,group C,high school,free/reduced,none,0.61,0.5180722891566265,0.5
+male,group D,bachelor's degree,standard,none,0.8,0.6746987951807228,0.6888888888888889
+female,group A,associate's degree,free/reduced,none,0.37,0.4819277108433735,0.5111111111111111
+female,group C,high school,standard,none,0.81,0.8072289156626506,0.8
+female,group C,associate's degree,standard,completed,0.59,0.6746987951807228,0.6888888888888889
+male,group B,some college,free/reduced,none,0.55,0.4578313253012048,0.4111111111111111
+male,group D,associate's degree,standard,none,0.72,0.7469879518072289,0.7111111111111111
+male,group D,high school,standard,none,0.69,0.6987951807228916,0.6777777777777778
+male,group C,some college,standard,none,0.69,0.5662650602409639,0.6444444444444445
+female,group C,bachelor's degree,free/reduced,none,0.5,0.5180722891566265,0.5444444444444444
+male,group B,some college,standard,completed,0.87,0.8072289156626506,0.8444444444444444
+male,group D,some high school,standard,completed,0.71,0.6265060240963856,0.6444444444444445
+male,group E,some college,standard,none,0.68,0.6626506024096386,0.6111111111111112
+male,group C,master's degree,free/reduced,completed,0.79,0.7228915662650602,0.7222222222222222
+female,group C,some high school,standard,completed,0.77,0.8795180722891566,0.8333333333333334
+male,group C,associate's degree,free/reduced,none,0.58,0.4578313253012048,0.4777777777777778
+female,group E,associate's degree,standard,none,0.84,0.9397590361445783,0.9111111111111111
+male,group D,some college,standard,none,0.55,0.4939759036144578,0.4666666666666667
+male,group E,bachelor's degree,free/reduced,completed,0.7,0.6144578313253012,0.6888888888888889
+female,group D,some college,free/reduced,completed,0.52,0.5060240963855421,0.6111111111111112
+male,group B,some college,standard,completed,0.69,0.7228915662650602,0.7444444444444445
+female,group C,high school,free/reduced,none,0.53,0.6626506024096386,0.6
+female,group D,some high school,standard,none,0.48,0.4939759036144578,0.4888888888888889
+male,group D,some high school,standard,completed,0.78,0.7710843373493976,0.8444444444444444
+female,group B,high school,standard,none,0.62,0.5421686746987951,0.5888888888888889
+male,group D,some college,standard,none,0.6,0.5542168674698795,0.5444444444444444
+female,group B,high school,standard,none,0.74,0.6626506024096386,0.6888888888888889
+female,group C,high school,standard,completed,0.58,0.6987951807228916,0.7444444444444445
+male,group B,high school,standard,completed,0.76,0.5421686746987951,0.5555555555555556
+female,group D,some high school,standard,none,0.68,0.6506024096385542,0.7222222222222222
+male,group A,some college,free/reduced,none,0.58,0.5180722891566265,0.5222222222222223
+male,group B,high school,standard,none,0.52,0.37349397590361444,0.43333333333333335
+male,group D,bachelor's degree,standard,none,0.75,0.6746987951807228,0.7111111111111111
+female,group B,some high school,free/reduced,completed,0.52,0.6024096385542169,0.6888888888888889
+female,group C,bachelor's degree,free/reduced,none,0.62,0.7349397590361446,0.7666666666666667
+male,group B,some college,standard,none,0.66,0.5783132530120482,0.5555555555555556
+female,group B,some high school,free/reduced,none,0.49,0.4939759036144578,0.5
+female,group B,high school,standard,none,0.66,0.6626506024096386,0.6666666666666666
+female,group C,some college,free/reduced,none,0.35,0.3253012048192771,0.36666666666666664
+female,group A,some college,standard,completed,0.72,0.7469879518072289,0.8
+male,group E,associate's degree,standard,completed,0.94,0.8192771084337349,0.8
+female,group D,associate's degree,free/reduced,none,0.46,0.46987951807228917,0.5222222222222223
+female,group B,master's degree,standard,none,0.77,0.8795180722891566,0.8222222222222222
+female,group B,high school,free/reduced,completed,0.76,0.8192771084337349,0.8
+female,group C,associate's degree,standard,completed,0.52,0.5060240963855421,0.5777777777777777
+male,group C,bachelor's degree,standard,completed,0.91,0.7710843373493976,0.7666666666666667
+female,group B,some high school,standard,completed,0.32,0.40963855421686746,0.37777777777777777
+female,group E,some high school,free/reduced,none,0.72,0.7469879518072289,0.7444444444444445
+female,group B,some college,standard,none,0.19,0.25301204819277107,0.24444444444444444
+male,group C,associate's degree,free/reduced,none,0.68,0.5783132530120482,0.5666666666666667
+female,group C,master's degree,free/reduced,none,0.52,0.5783132530120482,0.5666666666666667
+female,group B,high school,standard,none,0.48,0.5421686746987951,0.5555555555555556
+female,group D,some college,free/reduced,none,0.6,0.5903614457831325,0.6666666666666666
+male,group D,high school,free/reduced,none,0.66,0.6867469879518072,0.6555555555555556
+male,group E,some high school,standard,completed,0.89,0.8072289156626506,0.7444444444444445
+female,group B,high school,standard,none,0.42,0.42168674698795183,0.45555555555555555
+female,group E,associate's degree,free/reduced,completed,0.57,0.6144578313253012,0.7
+male,group D,high school,standard,none,0.7,0.6385542168674698,0.6666666666666666
+female,group E,associate's degree,free/reduced,none,0.7,0.8072289156626506,0.7888888888888889
+male,group E,some college,standard,none,0.69,0.5180722891566265,0.4888888888888889
+female,group C,associate's degree,standard,none,0.52,0.4578313253012048,0.5222222222222223
+male,group C,some high school,standard,completed,0.67,0.6746987951807228,0.6444444444444445
+male,group C,some high school,standard,completed,0.76,0.7590361445783133,0.7
+female,group E,associate's degree,standard,none,0.87,0.927710843373494,0.9444444444444444
+female,group B,some college,standard,none,0.82,0.8192771084337349,0.8555555555555555
+female,group C,some college,standard,none,0.73,0.7108433734939759,0.7555555555555555
+male,group A,some college,free/reduced,none,0.75,0.7710843373493976,0.7111111111111111
+female,group D,some college,free/reduced,none,0.64,0.6867469879518072,0.7222222222222222
+female,group E,high school,free/reduced,none,0.41,0.3373493975903614,0.3333333333333333
+male,group C,high school,standard,none,0.9,0.6987951807228916,0.6555555555555556
+male,group B,bachelor's degree,standard,none,0.59,0.4457831325301205,0.45555555555555555
+male,group A,some high school,standard,none,0.51,0.1686746987951807,0.28888888888888886
+male,group A,high school,free/reduced,none,0.45,0.3614457831325301,0.43333333333333335
+female,group C,master's degree,standard,completed,0.54,0.5662650602409639,0.6333333333333333
+male,group E,some high school,standard,completed,0.87,0.8072289156626506,0.7333333333333333
+female,group C,high school,standard,none,0.72,0.7590361445783133,0.8111111111111111
+male,group B,some high school,standard,completed,0.94,0.8313253012048193,0.8555555555555555
+female,group A,bachelor's degree,standard,none,0.45,0.5060240963855421,0.6
+male,group D,bachelor's degree,free/reduced,completed,0.61,0.6385542168674698,0.7333333333333333
+female,group B,high school,free/reduced,none,0.6,0.6626506024096386,0.6444444444444445
+female,group C,some high school,standard,none,0.77,0.891566265060241,0.8666666666666667
+female,group A,some high school,standard,completed,0.85,0.8795180722891566,0.9111111111111111
+female,group D,bachelor's degree,free/reduced,none,0.78,0.8795180722891566,0.9222222222222223
+male,group E,some college,free/reduced,completed,0.49,0.42168674698795183,0.45555555555555555
+female,group B,high school,free/reduced,none,0.71,0.8433734939759037,0.8
+female,group C,some high school,free/reduced,none,0.48,0.4939759036144578,0.4666666666666667
+male,group C,high school,standard,none,0.62,0.6024096385542169,0.5333333333333333
+female,group C,associate's degree,free/reduced,completed,0.56,0.6144578313253012,0.6666666666666666
+female,group C,some high school,standard,none,0.65,0.6265060240963856,0.7333333333333333
+female,group D,some high school,free/reduced,completed,0.69,0.8313253012048193,0.7888888888888889
+male,group B,some high school,standard,none,0.68,0.4457831325301205,0.4777777777777778
+female,group A,some college,free/reduced,none,0.61,0.5180722891566265,0.5222222222222223
+female,group C,bachelor's degree,free/reduced,completed,0.74,0.8313253012048193,0.8777777777777778
+male,group A,bachelor's degree,standard,none,0.64,0.5180722891566265,0.5333333333333333
+female,group B,high school,standard,completed,0.77,0.7831325301204819,0.8777777777777778
+male,group B,some college,standard,none,0.58,0.39759036144578314,0.3888888888888889
+female,group C,high school,standard,completed,0.6,0.5662650602409639,0.7111111111111111
+male,group E,high school,standard,none,0.73,0.5662650602409639,0.5222222222222223
+female,group A,high school,standard,completed,0.75,0.7831325301204819,0.7666666666666667
+male,group B,associate's degree,free/reduced,completed,0.58,0.4819277108433735,0.4777777777777778
+female,group C,associate's degree,standard,none,0.66,0.7228915662650602,0.7
+female,group D,high school,free/reduced,none,0.39,0.42168674698795183,0.4
+male,group C,some high school,standard,none,0.64,0.4939759036144578,0.45555555555555555
+female,group B,high school,free/reduced,completed,0.23,0.3253012048192771,0.28888888888888886
+male,group B,some college,free/reduced,completed,0.74,0.7228915662650602,0.7333333333333333
+female,group D,some high school,free/reduced,completed,0.4,0.5783132530120482,0.6
+male,group E,master's degree,standard,none,0.9,0.8192771084337349,0.8222222222222222
+male,group C,master's degree,standard,completed,0.91,0.8192771084337349,0.8333333333333334
+male,group D,high school,standard,none,0.64,0.4457831325301205,0.4444444444444444
+female,group C,high school,standard,none,0.59,0.6626506024096386,0.6444444444444445
+male,group D,associate's degree,standard,none,0.8,0.6987951807228916,0.6555555555555556
+male,group C,master's degree,standard,none,0.71,0.6024096385542169,0.6333333333333333
+female,group A,high school,standard,none,0.61,0.6144578313253012,0.5888888888888889
+female,group E,some college,standard,none,0.87,0.8192771084337349,0.9222222222222223
+male,group E,some high school,standard,none,0.82,0.6024096385542169,0.5666666666666667
+male,group C,some high school,standard,none,0.62,0.5662650602409639,0.5
+female,group B,bachelor's degree,standard,none,0.97,0.963855421686747,0.9555555555555556
+male,group B,some college,free/reduced,none,0.75,0.6144578313253012,0.6111111111111112
+female,group C,bachelor's degree,standard,none,0.65,0.7469879518072289,0.7888888888888889
+male,group B,high school,standard,completed,0.52,0.3855421686746988,0.4
+male,group C,associate's degree,free/reduced,none,0.87,0.6746987951807228,0.6888888888888889
+female,group C,associate's degree,standard,none,0.53,0.5421686746987951,0.4777777777777778
+female,group E,master's degree,free/reduced,none,0.81,0.8313253012048193,0.8555555555555555
+male,group D,bachelor's degree,free/reduced,completed,0.39,0.30120481927710846,0.3111111111111111
+female,group C,some college,standard,completed,0.71,0.6506024096385542,0.7777777777777778
+male,group C,associate's degree,standard,none,0.97,0.9156626506024096,0.9
+male,group D,some college,standard,completed,0.82,0.7831325301204819,0.8666666666666667
+male,group C,high school,free/reduced,none,0.59,0.43373493975903615,0.4666666666666667
+male,group B,associate's degree,standard,none,0.61,0.30120481927710846,0.34444444444444444
+male,group E,associate's degree,free/reduced,completed,0.78,0.6867469879518072,0.6888888888888889
+male,group C,associate's degree,free/reduced,none,0.49,0.40963855421686746,0.45555555555555555
+male,group B,high school,standard,none,0.59,0.4939759036144578,0.4111111111111111
+female,group C,some college,standard,completed,0.7,0.6626506024096386,0.7333333333333333
+male,group B,associate's degree,standard,completed,0.82,0.8072289156626506,0.7555555555555555
+male,group E,associate's degree,free/reduced,none,0.9,0.8795180722891566,0.8
+female,group C,bachelor's degree,free/reduced,none,0.43,0.5421686746987951,0.5666666666666667
+male,group C,some college,free/reduced,none,0.8,0.5662650602409639,0.6222222222222222
+male,group D,some college,standard,none,0.81,0.7831325301204819,0.8222222222222222
+male,group C,some high school,standard,none,0.57,0.5301204819277109,0.4888888888888889
+female,group D,some high school,standard,none,0.59,0.6626506024096386,0.7777777777777778
+female,group D,associate's degree,standard,none,0.64,0.7108433734939759,0.7111111111111111
+male,group C,bachelor's degree,standard,completed,0.63,0.5662650602409639,0.6222222222222222
+female,group E,bachelor's degree,standard,completed,0.71,0.6385542168674698,0.6666666666666666
+female,group B,high school,free/reduced,none,0.64,0.6746987951807228,0.6777777777777778
+male,group D,bachelor's degree,free/reduced,none,0.55,0.3493975903614458,0.37777777777777777
+female,group E,associate's degree,standard,none,0.51,0.40963855421686746,0.4888888888888889
+female,group C,associate's degree,standard,completed,0.62,0.7108433734939759,0.7777777777777778
+female,group E,associate's degree,standard,completed,0.93,1.0,0.9444444444444444
+male,group C,high school,free/reduced,none,0.54,0.6626506024096386,0.5444444444444444
+female,group D,some college,free/reduced,none,0.69,0.5783132530120482,0.7111111111111111
+male,group D,high school,free/reduced,none,0.44,0.40963855421686746,0.4222222222222222
+female,group E,some college,standard,completed,0.86,0.8192771084337349,0.9
+female,group E,associate's degree,standard,none,0.85,0.9036144578313253,0.8333333333333334
+female,group A,master's degree,free/reduced,none,0.5,0.6024096385542169,0.7
+male,group D,some high school,standard,completed,0.88,0.6867469879518072,0.7222222222222222
+female,group E,associate's degree,standard,none,0.59,0.5421686746987951,0.6555555555555556
+female,group E,some high school,free/reduced,none,0.32,0.20481927710843373,0.3111111111111111
+male,group B,high school,free/reduced,none,0.36,0.14457831325301204,0.18888888888888888
+female,group B,some high school,free/reduced,completed,0.63,0.7349397590361446,0.7666666666666667
+male,group D,associate's degree,standard,completed,0.67,0.4457831325301205,0.5888888888888889
+female,group D,some high school,standard,completed,0.65,0.7349397590361446,0.8
+male,group D,master's degree,standard,none,0.85,0.8072289156626506,0.8777777777777778
+female,group C,master's degree,standard,none,0.73,0.7349397590361446,0.7111111111111111
+female,group A,high school,free/reduced,completed,0.34,0.37349397590361444,0.34444444444444444
+female,group D,bachelor's degree,free/reduced,completed,0.93,1.0,1.0
+female,group D,some high school,free/reduced,none,0.67,0.8072289156626506,0.8222222222222222
+male,group D,some college,standard,none,0.88,0.7228915662650602,0.7444444444444445
+male,group B,high school,standard,none,0.57,0.37349397590361444,0.45555555555555555
+female,group D,some college,standard,completed,0.79,0.8072289156626506,0.9
+female,group C,bachelor's degree,free/reduced,none,0.67,0.6987951807228916,0.6888888888888889
+male,group E,bachelor's degree,standard,completed,0.7,0.5662650602409639,0.6666666666666666
+male,group D,bachelor's degree,free/reduced,none,0.5,0.30120481927710846,0.4222222222222222
+female,group A,some college,standard,none,0.69,0.8072289156626506,0.8
+female,group C,bachelor's degree,standard,completed,0.52,0.5301204819277109,0.6222222222222222
+female,group C,bachelor's degree,free/reduced,completed,0.47,0.5421686746987951,0.6222222222222222
+female,group B,associate's degree,free/reduced,none,0.46,0.5301204819277109,0.5
+female,group E,some college,standard,none,0.68,0.6385542168674698,0.6222222222222222
+male,group E,bachelor's degree,standard,completed,1.0,1.0,1.0
+female,group C,high school,standard,none,0.44,0.5301204819277109,0.4666666666666667
+female,group C,associate's degree,standard,completed,0.57,0.7228915662650602,0.7777777777777778
+male,group B,some college,standard,completed,0.91,0.9518072289156626,0.9
+male,group D,high school,free/reduced,none,0.69,0.6385542168674698,0.6333333333333333
+female,group C,high school,free/reduced,none,0.35,0.43373493975903615,0.4
+male,group D,high school,standard,none,0.72,0.5903614457831325,0.6222222222222222
+female,group B,associate's degree,free/reduced,none,0.54,0.5783132530120482,0.6111111111111112
+male,group D,high school,free/reduced,none,0.74,0.6385542168674698,0.6555555555555556
+male,group E,some high school,standard,completed,0.74,0.5662650602409639,0.5555555555555556
+male,group E,associate's degree,free/reduced,none,0.64,0.46987951807228917,0.4666666666666667
+female,group D,high school,free/reduced,completed,0.65,0.5301204819277109,0.6777777777777778
+male,group E,associate's degree,free/reduced,completed,0.46,0.3132530120481928,0.37777777777777777
+female,group C,some high school,free/reduced,none,0.48,0.46987951807228917,0.45555555555555555
+male,group C,some college,free/reduced,completed,0.67,0.6867469879518072,0.6666666666666666
+male,group D,some college,free/reduced,none,0.62,0.4819277108433735,0.5777777777777777
+male,group D,associate's degree,free/reduced,completed,0.61,0.6506024096385542,0.7
+male,group C,bachelor's degree,free/reduced,completed,0.7,0.6987951807228916,0.7111111111111111
+male,group C,associate's degree,standard,completed,0.98,0.8433734939759037,0.8888888888888888
+male,group D,some college,free/reduced,none,0.7,0.5542168674698795,0.5333333333333333
+male,group A,associate's degree,standard,none,0.67,0.4819277108433735,0.4777777777777778
+female,group E,high school,free/reduced,none,0.57,0.4939759036144578,0.5222222222222223
+male,group D,some college,standard,completed,0.85,0.7710843373493976,0.8333333333333334
+male,group D,some high school,standard,completed,0.77,0.6144578313253012,0.6555555555555556
+male,group C,master's degree,free/reduced,completed,0.72,0.5903614457831325,0.6888888888888889
+female,group D,master's degree,standard,none,0.78,0.891566265060241,0.9555555555555556
+male,group C,high school,standard,none,0.81,0.5903614457831325,0.6
+male,group A,some high school,free/reduced,completed,0.61,0.5421686746987951,0.5666666666666667
+female,group B,high school,standard,none,0.58,0.6144578313253012,0.5666666666666667
+female,group C,associate's degree,standard,none,0.54,0.5301204819277109,0.5333333333333333
+male,group B,high school,standard,none,0.82,0.7831325301204819,0.7777777777777778
+female,group D,some college,free/reduced,none,0.49,0.4939759036144578,0.5555555555555556
+male,group B,some high school,free/reduced,completed,0.49,0.39759036144578314,0.4666666666666667
+female,group E,high school,free/reduced,completed,0.57,0.6987951807228916,0.7
+male,group E,high school,standard,none,0.94,0.6746987951807228,0.6777777777777778
+female,group D,some college,standard,completed,0.75,0.7228915662650602,0.8111111111111111
+female,group E,some high school,free/reduced,none,0.74,0.6867469879518072,0.6888888888888889
+male,group C,high school,standard,completed,0.58,0.42168674698795183,0.4888888888888889
+female,group C,some college,standard,none,0.62,0.6265060240963856,0.6555555555555556
+male,group E,associate's degree,standard,none,0.72,0.4819277108433735,0.5777777777777777
+male,group C,some college,standard,none,0.84,0.8433734939759037,0.7888888888888889
+female,group D,master's degree,standard,none,0.92,1.0,1.0
+female,group D,high school,standard,none,0.45,0.5542168674698795,0.5444444444444444
+male,group C,high school,standard,none,0.75,0.7710843373493976,0.6777777777777778
+female,group A,some college,standard,none,0.56,0.4939759036144578,0.6
+female,group D,some high school,free/reduced,none,0.48,0.4457831325301205,0.4777777777777778
+female,group E,associate's degree,standard,none,1.0,1.0,1.0
+female,group C,some high school,free/reduced,completed,0.65,0.7108433734939759,0.7222222222222222
+male,group D,some college,standard,none,0.72,0.4819277108433735,0.5333333333333333
+female,group D,some college,standard,none,0.62,0.6385542168674698,0.6888888888888889
+male,group A,some high school,standard,completed,0.66,0.6144578313253012,0.6
+male,group C,some college,standard,none,0.63,0.5542168674698795,0.5555555555555556
+female,group E,associate's degree,standard,none,0.68,0.7108433734939759,0.6333333333333333
+female,group B,bachelor's degree,standard,none,0.75,0.8072289156626506,0.7777777777777778
+female,group D,bachelor's degree,standard,none,0.89,1.0,1.0
+male,group C,some high school,standard,completed,0.78,0.6626506024096386,0.6555555555555556
+female,group A,high school,free/reduced,completed,0.53,0.39759036144578314,0.5555555555555556
+female,group D,some college,free/reduced,none,0.49,0.5783132530120482,0.5666666666666667
+female,group A,some college,standard,none,0.54,0.5542168674698795,0.6333333333333333
+female,group C,some college,standard,completed,0.64,0.7831325301204819,0.7444444444444445
+male,group B,some college,free/reduced,completed,0.6,0.5421686746987951,0.5555555555555556
+male,group C,associate's degree,standard,none,0.62,0.5783132530120482,0.5333333333333333
+male,group D,high school,standard,completed,0.55,0.2891566265060241,0.4222222222222222
+female,group C,associate's degree,standard,none,0.91,0.9397590361445783,0.9333333333333333
+female,group B,high school,free/reduced,none,0.08,0.08433734939759036,0.14444444444444443
+male,group D,some high school,standard,none,0.81,0.7349397590361446,0.7555555555555555
+male,group B,some high school,standard,completed,0.79,0.8192771084337349,0.8444444444444444
+female,group A,some college,standard,completed,0.78,0.8433734939759037,0.9
+female,group C,some high school,standard,none,0.74,0.6987951807228916,0.8
+male,group A,high school,standard,none,0.57,0.40963855421686746,0.4888888888888889
+female,group C,associate's degree,standard,none,0.4,0.5060240963855421,0.45555555555555555
+male,group E,some high school,standard,completed,0.81,0.6987951807228916,0.7333333333333333
+female,group A,some high school,free/reduced,none,0.44,0.3373493975903614,0.3888888888888889
+female,group D,some college,free/reduced,completed,0.67,0.8313253012048193,0.8111111111111111
+male,group E,high school,free/reduced,completed,0.86,0.7710843373493976,0.7222222222222222
+female,group B,some high school,standard,completed,0.65,0.7831325301204819,0.7555555555555555
+female,group D,associate's degree,free/reduced,none,0.55,0.7108433734939759,0.7333333333333333
+female,group D,bachelor's degree,free/reduced,none,0.62,0.6626506024096386,0.7111111111111111
+male,group A,high school,standard,none,0.63,0.5542168674698795,0.5777777777777777
+female,group E,master's degree,standard,completed,0.88,0.9879518072289156,0.9444444444444444
+male,group C,high school,free/reduced,none,0.62,0.4578313253012048,0.5
+female,group C,high school,free/reduced,completed,0.59,0.6506024096385542,0.6111111111111112
+female,group D,some college,standard,completed,0.68,0.7349397590361446,0.7444444444444445
+female,group D,some college,free/reduced,none,0.77,0.8313253012048193,0.8444444444444444
